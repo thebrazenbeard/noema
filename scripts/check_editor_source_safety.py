@@ -11,6 +11,8 @@ from pathlib import Path
 import re
 
 
+import utils.transport
+import utils.session
 _AUTORUN = re.compile(r"(?i)[\"']?runOn[\"']?\s*:\s*[\"']?folderOpen\b")
 _ALLOW_AUTO = re.compile(
     r"(?i)[\"']?task\.allowAutomaticTasks[\"']?\s*:\s*(?:true\b|[\"'](?:on|allow)[\"'])"
